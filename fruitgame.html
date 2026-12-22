@@ -203,7 +203,7 @@ Module.expectedDataFileDownloads++;
     }
     var PACKAGE_NAME = 'fruitgame.data';
     var REMOTE_PACKAGE_NAME = (Module['filePackagePrefixURL'] || '') + 'fruitgame.data';
-    var REMOTE_PACKAGE_SIZE = 2058363;
+    var REMOTE_PACKAGE_SIZE = 3727369;
     var PACKAGE_UUID = '51f84d03-0c74-4552-ac13-924e79e76977';
   
     function fetchRemotePackage(packageName, packageSize, callback, errback) {
@@ -304,13 +304,14 @@ function assert(check, msg) {
       },
     };
 
-      new DataRequest(0, 5909, 0, 0).open('GET', 'fruitgame.ax');
-      new DataRequest(5909, 179146, 0, 0).open('GET', 'basket.png');
-      new DataRequest(179146, 444231, 0, 0).open('GET', 'fruit.png');
-      new DataRequest(444231, 521485, 0, 0).open('GET', 'monkey.png');
-      new DataRequest(521485, 568704, 0, 0).open('GET', 'skull1.png');
-      new DataRequest(568704, 1735863, 0, 0).open('GET', 'skull2.png');
-      new DataRequest(1735863, 2058363, 0, 0).open('GET', 'tree.png');
+      new DataRequest(0, 5947, 0, 0).open('GET', 'fruitgame.ax');
+      new DataRequest(5947, 179184, 0, 0).open('GET', 'basket.png');
+      new DataRequest(179184, 444269, 0, 0).open('GET', 'fruit.png');
+      new DataRequest(444269, 2113237, 0, 0).open('GET', 'happytime.mp3');
+      new DataRequest(2113237, 2190491, 0, 0).open('GET', 'monkey.png');
+      new DataRequest(2190491, 2237710, 0, 0).open('GET', 'skull1.png');
+      new DataRequest(2237710, 3404869, 0, 0).open('GET', 'skull2.png');
+      new DataRequest(3404869, 3727369, 0, 0).open('GET', 'tree.png');
 
 
     function processPackageData(arrayBuffer) {
@@ -327,6 +328,7 @@ function assert(check, msg) {
           DataRequest.prototype.requests["fruitgame.ax"].onload();
           DataRequest.prototype.requests["basket.png"].onload();
           DataRequest.prototype.requests["fruit.png"].onload();
+          DataRequest.prototype.requests["happytime.mp3"].onload();
           DataRequest.prototype.requests["monkey.png"].onload();
           DataRequest.prototype.requests["skull1.png"].onload();
           DataRequest.prototype.requests["skull2.png"].onload();
